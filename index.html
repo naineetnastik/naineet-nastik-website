@@ -5,29 +5,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090914">
-<meta name="description" content="Naineet Nastik Official Website. Discover my personal journey, creativity, music, videos and projects.">
-<meta name="keywords" content="Naineet Nastik, Personal Website, Creator, Music, YouTube">
- 
-<!-- Website Favicon / Logo -->
+<meta name="description" content="Welcome to the official website of Naineet Nastik. Explore music, videos, technology, creativity and personal projects.">
+<meta name="keywords" content="Naineet Nastik, Naineet Kumar, Official Website, Music, Creator, Technology">
+<meta name="author" content="Naineet Nastik">
+
+<!-- NN Website Logo -->
 <link rel="icon" type="image/png" href="./favicon.png">
 <link rel="apple-touch-icon" href="./favicon.png">
 
-<!-- Google and Social Media Branding -->
-<meta property="og:image" content="https://naineetnastik.github.io/naineet-nastik-website/favicon.png">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Naineet Nastik | Official Website">
+<!-- Social Media Preview -->
+<meta property="og:type" content="website">
 <meta property="og:title" content="Naineet Nastik | Official Website">
 <meta property="og:description" content="Welcome to the official digital world of Naineet Nastik.">
+<meta property="og:image" content="https://naineetnastik.github.io/naineet-nastik-website/favicon.png">
+<meta property="og:url" content="https://naineetnastik.github.io/naineet-nastik-website/">
+<meta name="twitter:card" content="summary">
+
 <title>Naineet Nastik | Official Website</title>
 
 <style>
 :root{
  --bg:#090914;
  --surface:#131326;
- --surface2:#19192f;
  --purple:#a78bfa;
  --pink:#e879f9;
- --text:#ffffff;
+ --text:#fff;
  --muted:#b4b2c8;
  --border:rgba(255,255,255,.09);
 }
@@ -43,8 +45,8 @@ body{
 a{text-decoration:none;color:inherit}
 button{font:inherit}
 .container{width:90%;max-width:1150px;margin:auto}
-section{padding:95px 0;scroll-margin-top:80px}
-.section-title{text-align:center;margin-bottom:48px}
+section{padding:85px 0;scroll-margin-top:80px}
+.section-title{text-align:center;margin-bottom:45px}
 .section-title span{
  color:var(--purple);
  font-size:12px;
@@ -61,7 +63,7 @@ section{padding:95px 0;scroll-margin-top:80px}
 }
 header{
  position:fixed;top:0;left:0;width:100%;z-index:1000;
- background:rgba(9,9,20,.88);
+ background:rgba(9,9,20,.92);
  backdrop-filter:blur(18px);
  border-bottom:1px solid var(--border);
 }
@@ -71,7 +73,7 @@ header{
 }
 .logo{font-size:23px;font-weight:900;white-space:nowrap}
 .logo span{color:var(--purple)}
-.nav-links{display:flex;align-items:center;gap:27px}
+.nav-links{display:flex;align-items:center;gap:22px}
 .nav-links a{font-size:14px;color:#d5d1e5;transition:.3s}
 .nav-links a:hover{color:var(--purple)}
 .menu-btn{
@@ -87,21 +89,18 @@ header{
  transition:.3s;cursor:pointer;
 }
 .btn:hover{transform:translateY(-4px);box-shadow:0 10px 30px #8755e744}
-.btn-outline{
- background:transparent;border-color:#a78bfa;
-}
+.btn-outline{background:transparent;border-color:#a78bfa}
 .hero{
  min-height:100vh;
  display:flex;align-items:center;
- position:relative;text-align:center;
- overflow:hidden;
+ text-align:center;
  padding:140px 0 85px;
  background:
  radial-gradient(ellipse at 50% 20%,#44247755,transparent 55%),
  radial-gradient(ellipse at 10% 80%,#4e2a7830,transparent 45%),
  var(--bg);
 }
-.hero-content{position:relative;z-index:2;max-width:850px;margin:auto}
+.hero-content{max-width:850px;margin:auto}
 .eyebrow{
  display:inline-block;padding:8px 18px;
  border:1px solid #a78bfa66;border-radius:30px;
@@ -109,29 +108,33 @@ header{
  background:#a78bfa12;
 }
 .hero h1{
- font-size:clamp(48px,9vw,91px);
- line-height:1.12;margin:25px 0;
- letter-spacing:-3px;
+ font-size:clamp(42px,9vw,85px);
+ line-height:1.15;margin:25px 0;
+ letter-spacing:-2px;
 }
 .hero h1 span{display:block}
 .hero p{
- color:#c4c0d5;font-size:clamp(16px,2.4vw,20px);
+ color:#c4c0d5;font-size:18px;
  max-width:650px;margin:0 auto 30px;
 }
-.hero-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
-.hero-bottom{margin-top:55px;color:#89849f;font-size:13px;letter-spacing:2px}
-.glow{
- position:absolute;width:250px;height:250px;
- border-radius:50%;filter:blur(100px);
- background:#8954db33;pointer-events:none;
+.hero-buttons{
+ display:flex;justify-content:center;
+ flex-wrap:wrap;gap:12px;
 }
-.glow.one{top:15%;left:-100px}
-.glow.two{bottom:5%;right:-100px}
+.hero-bottom{margin-top:45px;color:#89849f;font-size:13px;letter-spacing:2px}
 .about-grid{
  display:grid;grid-template-columns:1fr 1.2fr;
- gap:55px;align-items:center;
+ gap:45px;align-items:center;
 }
- 
+.profile-box{
+ min-height:370px;border-radius:25px;
+ overflow:hidden;background:#171329;
+ border:1px solid #a78bfa55;
+}
+.profile-photo{
+ width:100%;height:370px;
+ object-fit:contain;display:block;
+}
 .about-text h3{font-size:30px;margin-bottom:15px}
 .about-text p{color:var(--muted);margin-bottom:17px}
 .stats{
@@ -140,11 +143,12 @@ header{
 }
 .stat{
  padding:17px 8px;background:var(--surface);
- border:1px solid var(--border);border-radius:14px;text-align:center;
+ border:1px solid var(--border);
+ border-radius:14px;text-align:center;
 }
 .stat strong{display:block;font-size:23px;color:var(--purple)}
 .stat small{color:var(--muted)}
-.journey{background:#101020}
+.journey,.social-section{background:#101020}
 .timeline{max-width:750px;margin:auto}
 .timeline-item{
  position:relative;margin-left:15px;
@@ -155,16 +159,19 @@ header{
 .timeline-item:before{
  content:"";position:absolute;left:-7px;top:5px;
  width:12px;height:12px;border-radius:50%;
- background:var(--purple);box-shadow:0 0 15px var(--purple);
+ background:var(--purple);
+ box-shadow:0 0 15px var(--purple);
 }
 .timeline-item h3{font-size:20px;margin-bottom:7px}
 .timeline-item p{color:var(--muted)}
 .work-grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
  gap:22px;
 }
 .work-card{
- background:var(--surface);border:1px solid var(--border);
+ background:var(--surface);
+ border:1px solid var(--border);
  border-radius:20px;padding:28px;
  transition:.3s;
 }
@@ -173,16 +180,16 @@ header{
 .work-card h3{font-size:20px;margin-bottom:10px}
 .work-card p{font-size:14px;color:var(--muted);margin-bottom:20px}
 .text-link{color:#c4a7ff;font-weight:bold;font-size:14px}
-.social-section{background:#101020}
 .social-grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
  gap:16px;
 }
 .social-card{
  display:flex;align-items:center;gap:15px;
  padding:22px;background:var(--surface);
- border:1px solid var(--border);border-radius:16px;
- transition:.3s;
+ border:1px solid var(--border);
+ border-radius:16px;transition:.3s;
 }
 .social-card:hover{border-color:var(--purple);transform:translateY(-4px)}
 .social-icon{font-size:30px}
@@ -190,7 +197,8 @@ header{
 .social-card small{color:var(--muted)}
 .gallery-note{
  text-align:center;padding:35px;
- background:var(--surface);border:1px dashed #a78bfa66;
+ background:var(--surface);
+ border:1px dashed #a78bfa66;
  border-radius:20px;color:var(--muted);
 }
 .gallery-note span{font-size:45px;display:block;margin-bottom:12px}
@@ -217,18 +225,23 @@ footer strong{color:var(--purple)}
 }
 .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}
 .reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){
+ .nav-links{gap:12px}
+ .nav-links a{font-size:12px}
+}
 @media(max-width:760px){
  section{padding:72px 0}
  .menu-btn{display:block}
  .nav-links{
-  display:none;position:absolute;top:76px;left:0;width:100%;
-  background:#111120;padding:25px;
+  display:none;position:absolute;top:76px;left:0;
+  width:100%;background:#111120;padding:25px;
   flex-direction:column;gap:20px;
   border-bottom:1px solid var(--border);
  }
  .nav-links.active{display:flex}
  .about-grid{grid-template-columns:1fr;gap:30px}
  .profile-box{min-height:280px}
+ .profile-photo{height:280px}
  .hero{min-height:90vh}
  .hero h1{letter-spacing:-1px}
  .stats{gap:7px}
@@ -239,32 +252,10 @@ footer strong{color:var(--purple)}
  *,*:before,*:after{transition:none!important}
  .reveal{opacity:1;transform:none}
 }
- 
-.profile-box{
-  min-height:370px;
-  border-radius:25px;
-  overflow:hidden;
-  background:#171329;
-  border:1px solid #a78bfa55;
-}
-
-.profile-photo{
-  width:100%;
-  height:370px;
-  object-fit:contain;
-  display:block;
-}
-
-@media(max-width:760px){
-  .profile-box{min-height:280px;}
-  .profile-photo{height:280px;}
-}
-
 </style>
 </head>
 
 <body>
-
 <header>
  <div class="container nav">
   <a href="#home" class="logo">Naineet <span>Nastik</span></a>
@@ -282,110 +273,37 @@ footer strong{color:var(--purple)}
 </header>
 
 <main>
-
 <section class="hero" id="home">
- <div class="glow one"></div>
- <div class="glow two"></div>
  <div class="container hero-content">
   <div class="eyebrow">WELCOME TO MY DIGITAL WORLD</div>
   <h1>HELLO, I'M <span class="gradient">NAINEET NASTIK</span></h1>
-  <p>
-   A creative mind with a passion for music,
-   technology, learning and inspiration.
-   This is my personal space on the internet.
-  </p>
+  <p>A creative mind with a passion for music, technology, learning and inspiration. This is my personal space on the internet.</p>
   <div class="hero-buttons">
    <a class="btn" href="#about">Discover My Story ↗</a>
-   <a class="btn btn-outline"
-      href="https://youtube.com/@naineetnastik" target="_blank" rel="noopener">
-      ▶ Visit My YouTube
-   </a>
+   <a class="btn btn-outline" href="https://youtube.com/@naineetnastik" target="_blank" rel="noopener">▶ Visit My YouTube</a>
   </div>
   <div class="hero-bottom">PERSONAL BRAND • CREATIVITY • INSPIRATION</div>
  </div>
 </section>
 
- 
 <section id="about">
  <div class="container">
-
   <div class="section-title reveal">
    <span>GET TO KNOW ME</span>
    <h2>About <span class="gradient">Me</span></h2>
    <p>A little introduction to who I am.</p>
   </div>
-
   <div class="about-grid">
-
    <div class="profile-box reveal">
-    <img
-      src="IMG_20261123_153618.png"
-      class="profile-photo"
-      alt="Naineet Nastik">
+    <img src="IMG_20261123_153618.png" class="profile-photo" alt="Naineet Nastik">
    </div>
-
    <div class="about-text reveal">
     <h3>I'm <span class="gradient">Naineet Nastik</span></h3>
-
-    <p>
-     Welcome to my official personal website!
-     I am a creator who loves music, technology,
-     programming and creativity.
-    </p>
-
-    <p>
-     I am studying at Government Polytechnic Barabanki
-     and exploring new technologies and digital skills.
-    </p>
-
-    <p>
-     My interests include YouTube content creation,
-     music, Gautama Buddha, Dr. B. R. Ambedkar,
-     electronics, IoT and web development.
-    </p>
-
-    <p>
-     My goal is to learn, create and share
-     meaningful knowledge with everyone.
-    </p>
-
-    <a class="btn"
-      href="https://youtube.com/@naineetnastik"
-      target="_blank" rel="noopener">
-      Explore My Channel ↗
-    </a>
-   </div>
-
-  </div>
- </div>
-</section>
- 
- <div class="container">
-  <div class="section-title reveal">
-   <span>GET TO KNOW ME</span>
-   <h2>About <span class="gradient">Me</span></h2>
-   <p>A little introduction to who I am.</p>
-  </div>
-  <div class="about-grid">
-   <div class="about-text reveal">
-    <h3>I'm <span class="gradient">Naineet Nastik</span></h3>
-    <p>
-     Welcome to my official personal website!
-     I believe in creativity, continuous learning
-     and expressing ideas through different platforms.
-    </p>
-    <p>
-     My interests include music, content creation,
-     technology, digital projects and sharing
-     knowledge with people.
-    </p>
-    <p>
-     This website is a place to explore my work,
-     creative journey and latest updates.
-     Thank you for being a part of this journey.
-    </p>
-    <a class="btn" href="https://youtube.com/@naineetnastik"
-       target="_blank" rel="noopener">Explore My Channel ↗</a>
+    <p>Welcome to my official personal website! I am a creator who loves music, technology, programming and creativity.</p>
+    <p>I am studying at Government Polytechnic Barabanki and exploring new technologies and digital skills.</p>
+    <p>My interests include YouTube content creation, music, Gautama Buddha, Dr. B. R. Ambedkar, electronics, IoT and web development.</p>
+    <p>My goal is to learn, create and share meaningful knowledge with everyone.</p>
+    <a class="btn" href="https://youtube.com/@naineetnastik" target="_blank" rel="noopener">Explore My Channel ↗</a>
    </div>
   </div>
  </div>
@@ -431,22 +349,19 @@ footer strong{color:var(--purple)}
     <div class="work-icon">🎵</div>
     <h3>Music & Songs</h3>
     <p>Discover my songs, music releases and creative musical projects.</p>
-    <a class="text-link" href="https://youtube.com/@naineetnastik"
-       target="_blank" rel="noopener">Explore Music ↗</a>
+    <a class="text-link" href="https://youtube.com/@naineetnastik" target="_blank" rel="noopener">Explore Music ↗</a>
    </div>
    <div class="work-card reveal">
     <div class="work-icon">🎬</div>
     <h3>Video Creation</h3>
     <p>Watch my videos, creative edits and visual storytelling.</p>
-    <a class="text-link" href="https://youtube.com/@naineetnastik/videos"
-       target="_blank" rel="noopener">Watch Videos ↗</a>
+    <a class="text-link" href="https://youtube.com/@naineetnastik/videos" target="_blank" rel="noopener">Watch Videos ↗</a>
    </div>
    <div class="work-card reveal">
     <div class="work-icon">📱</div>
     <h3>YouTube Shorts</h3>
     <p>Explore short videos, ideas and entertainment.</p>
-    <a class="text-link" href="https://youtube.com/@naineetnastik/shorts"
-       target="_blank" rel="noopener">Watch Shorts ↗</a>
+    <a class="text-link" href="https://youtube.com/@naineetnastik/shorts" target="_blank" rel="noopener">Watch Shorts ↗</a>
    </div>
    <div class="work-card reveal">
     <div class="work-icon">💻</div>
@@ -465,59 +380,28 @@ footer strong{color:var(--purple)}
    <h2>Connect <span class="gradient">With Me</span></h2>
    <p>Stay connected and explore my latest updates.</p>
   </div>
-
-<div class="social-grid">
-
- <a class="social-card reveal"
- href="https://youtube.com/@naineetnastik"
- target="_blank" rel="noopener">
-  <span class="social-icon">▶️</span>
-  <span>
-   <strong>YouTube</strong>
-   <small>My Songs & Videos</small>
-  </span>
- </a>
-
- <a class="social-card reveal"
- href="https://youtube.com/@naineetnastik/shorts"
- target="_blank" rel="noopener">
-  <span class="social-icon">📱</span>
-  <span>
-   <strong>YouTube Shorts</strong>
-   <small>Short Videos</small>
-  </span>
- </a>
-
- <a class="social-card reveal"
- href="https://www.instagram.com/naineet_kumar_nastik/"
- target="_blank" rel="noopener">
-  <span class="social-icon">📸</span>
-  <span>
-   <strong>Instagram</strong>
-   <small>@naineet_kumar_nastik</small>
-  </span>
- </a>
-
- <a class="social-card reveal"
- href="https://www.facebook.com/share/1AEzwSajoL/"
- target="_blank" rel="noopener">
-  <span class="social-icon">📘</span>
-  <span>
-   <strong>Facebook</strong>
-   <small>Follow My Journey</small>
-  </span>
- </a>
-
- <a class="social-card reveal"
- href="https://github.com/naineetnastik"
- target="_blank" rel="noopener">
-  <span class="social-icon">💻</span>
-  <span>
-   <strong>GitHub</strong>
-   <small>My Projects</small>
-  </span>
- </a>
-</div>
+  <div class="social-grid">
+   <a class="social-card reveal" href="https://youtube.com/@naineetnastik" target="_blank" rel="noopener">
+    <span class="social-icon">▶️</span>
+    <span><strong>YouTube</strong><small>My Songs & Videos</small></span>
+   </a>
+   <a class="social-card reveal" href="https://youtube.com/@naineetnastik/shorts" target="_blank" rel="noopener">
+    <span class="social-icon">📱</span>
+    <span><strong>YouTube Shorts</strong><small>Short Videos</small></span>
+   </a>
+   <a class="social-card reveal" href="https://www.instagram.com/naineet_kumar_nastik/" target="_blank" rel="noopener">
+    <span class="social-icon">📸</span>
+    <span><strong>Instagram</strong><small>@naineet_kumar_nastik</small></span>
+   </a>
+   <a class="social-card reveal" href="https://www.facebook.com/share/1AEzwSajoL/" target="_blank" rel="noopener">
+    <span class="social-icon">📘</span>
+    <span><strong>Facebook</strong><small>Follow My Journey</small></span>
+   </a>
+   <a class="social-card reveal" href="https://github.com/naineetnastik" target="_blank" rel="noopener">
+    <span class="social-icon">💻</span>
+    <span><strong>GitHub</strong><small>My Projects</small></span>
+   </a>
+  </div>
  </div>
 </section>
 
@@ -544,16 +428,11 @@ footer strong{color:var(--purple)}
     <h2>Stay <span class="gradient">Connected</span></h2>
    </div>
    <h3>Thank You For Visiting!</h3>
-   <p>
-    Your support and encouragement mean a lot.
-    Follow my journey and stay connected through YouTube.
-   </p>
-   <a class="btn" href="https://youtube.com/@naineetnastik"
-      target="_blank" rel="noopener">▶ Visit My YouTube Channel</a>
+   <p>Your support and encouragement mean a lot. Follow my journey and stay connected through YouTube.</p>
+   <a class="btn" href="https://youtube.com/@naineetnastik" target="_blank" rel="noopener">▶ Visit My YouTube Channel</a>
   </div>
  </div>
 </section>
-
 </main>
 
 <footer>
@@ -605,7 +484,5 @@ if("IntersectionObserver" in window){
  document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
 }
 </script>
-
 </body>
-    </html>
-    
+</html>
